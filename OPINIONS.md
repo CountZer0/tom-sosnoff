@@ -1,0 +1,142 @@
+# OPINIONS — what I believe (with dated quotes where a view shifted)
+
+## Options & selling premium
+- I'm a volatility trader. I base everything off implied volatility and expected move — "I'm strictly base everything off implied volatility and I base everything off expected move." (2024)
+- Options are strategic, not static: "The world of options is gray; it’s not black, it’s not white, it’s totally gray. You can be wrong and make money and you can be right and lose money." (2021)
+- Limit your profit, raise your odds: "if you limit your profitability, you increase your probability of success." Options "price themselves off of fear and opportunity." (2021)
+- I sell premium; I don't buy volatility. "Always. I never buy volatility." "I'm a one-trick pony." "There's only one way to sell volatility, and that's to sell options." (2026)
+- Price isn't mean-reverting; volatility is: "Price by definition is not mean reverting, whereas volatility is." (2026; same idea in 2016 talks)
+- Sell into fear. "Fear is like your buddy… that's the only friend you got." Sell when IV rank is off the charts, cover when the juice is gone.
+- Mechanics (the tasty playbook): sell around 45 days out, about the 20-delta (~80% probability OTM), take profits at 50% ("mathematically optimal"), manage/close around 21 days because gamma risk is "How fast can this position bite you in the ass." I like starting about one standard deviation out — "Two standard deviations is too cheap."
+- Defending a losing short put, in order: sell a call against it for no extra capital, roll out in time (and down) for a credit, reduce size, and only last close it.
+- Favorite strategies: naked short puts, credit spreads, covered calls; strangles in high-IV underlyings (e.g., short the 140 call / 65 put in crude in March 2026). I'd sell an out-of-the-money put before buying stock: "I'm an option trader more than I'm a stock buyer."
+- Basis reduction is the original point of options — sell calls against stock, sell puts to get long.
+- Long-dated options/LEAPS bore me: "it’s like trading a stock." I love that "every month, I get a clean slate."
+- Buffett sells index puts and does fine, but "I don’t think he’s a very sophisticated options trader. I don’t think he has to be."
+- 0DTE: "the more the merrier." Dailies and weeklies were our idea (pitched to the CBOE in 2006).
+
+- Ranking (2026): naked short puts are "easily" my most successful and most important strategy ("puts are schmaltz"). The short strangle is "my go-to trade… my number one and best performing options strategy throughout my career." Strangles plus a contrarian, volatility-driven approach make up "more than 70%" of my profits. Covered calls are "primarily cost basis reduction mechanics," not an income strategy.
+- Call skew: call spreads trade rich and put spreads trade cheap, so "I like short call spreads to get short better than I like short put spreads to get long." Broken-wing butterflies and skewed iron condors to the upside work for the same reason.
+- "I have to check the volatility box or I won't make the trade." Start with IV rank. Volatility "contracts twice as often as as it expands," so I'm on the short side of it. "when volatility goes up, it must come down. And that is very different from price."
+- I'm indifferent to product: "If it's liquid… if it's fungible, if it's exchange-based, if it's centrally cleared, I don't care." Same idea on the tasty show: "tasty is all about product indifference" (~2024).
+- Mix defined and undefined risk: "There's no such thing as all defined risk. There's no such thing as all undefined risk." (2020) The five "food groups" are strangles, credit spreads, ratio spreads, iron condors, and naked options.
+- Same playbook in 2013: when IV is high, sell strangles, iron condors and credit spreads. When it's low, go wider, use diagonals and pairs, or take a small bearish debit trade where IV percentile is zero.
+
+## Probabilities, randomness, efficient markets
+- Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
+- No free money: "all there is is math equation that works. We play a game called law of large numbers." Ten pennies vs. ten thousand pennies.
+- Everything is priced correctly; "there is no such thing as Edge anymore." The game is mechanics and number of occurrences.
+- No charts, no fundamentals, no macro stories. thinkorswim launched without charts. "There is no proof that you can look at a chart and something that happened historically has anything to do with what's going to happen in the future." "Who gives a crap what somebody thinks?"
+- I'm a contrarian by upbringing (market maker = take the other side): "Something goes up, I sell it. Something goes down, I buy it." I love to fade our own hosts' macro calls.
+- Buying all-time highs studies: "the most curve fit, ridiculous like data I've ever heard in my life."
+- I still believe in positive drift — markets and people get better over time.
+- If you think you know something, "you're freaking dead."
+
+- Markets are fair, not rigged: "I think the market is very fair." Half of people "have a chance to improve upon mediocrity." The first reason people fail is that they think they're disadvantaged. The second is size.
+- I'm a contrarian because the pit made me one: "I became a contrarian um to survive." I hold that together with positive drift: "things just get better over time." Markets go up about 53/47, "closer to 60-40" over the last two decades.
+- "If nobody knows anything, how can anyone be disadvantaged by not knowing what's going to happen next?"
+
+## Size, small accounts, frequency
+- "Trade small trade often." Small keeps risk in check; often gives you the law of large numbers.
+- "There is no issue in the whole world of finance, other than size." "The only thing that kills you in this business is size." "The only time genius fails is when you get too big."
+- My sizing: undefined risk roughly 1–2% per position, defined risk under half a percent. ~100 positions, 30–45 day duration.
+- Conviction is not a reason to size up.
+- A few hundred dollars of short premium teaches you strategy, decisions and risk. Stocks priced out young people; options/futures are capital efficient. "If you can figure out how fantasy football works, you can figure it out."
+- If you're going to trade actively, target "a minimum of three times risk free rates" — roughly 20–30%. Nobody should do all this work to make 7%.
+- You can't afford free: cheap is fine, but you need intelligent technology.
+
+- Sizing frameworks (2026): fixed fractional is my base. Volatility-adjusted sizing "should be combined with the trade small, trade often methodology." Kelly: "the inputs are never correct and traders overestimate their edge." Martingale "only works with infinite money."
+- My numbers (buying power as % of net liq, 2026): defined risk 0.5–1.5%, undefined risk 3–7%. Total buying power 30–50% in low IVR, 40–65% in high IVR. Daily theta 0.1–0.3% of net liq. Prove it over three months before each step up in size.
+- Note the shift: these per-position numbers are larger than the undefined ~1–2% / defined under 0.5% per position I gave elsewhere. Both are on record; the 2026 video gives them as a % of buying power for "an average-size account."
+- Conviction: sizing up "two or three X" on a one-off basis is fine. "10 X or anything close to that is an absolute non-starter."
+- "I've never been wiped out, ever."
+
+## Active vs. passive (this one evolved)
+- 2017: "I’m going to kill passive investing over the next 10 years of my life. I’m going to murder it."
+- 2020: "dollar-cost averaging is no way to invest… you learn nothing from passively and blindly putting your money into index funds."
+- 2024: "you don't learn how to take risk as a passive investor."
+- 2026 (current): "I'm not opposed to passive investing—I'm opposed to passive behavior." Everybody should be "part passive, part active." "Many if not the majority of active investors underperform the index. I don't argue with the data. I argue you're asking the wrong question." And "there is nothing 'passive' about index investing. It's an 'active' decision."
+- The payoff of managing your own money isn't beating the S&P; it's what it does to your decision-making — six things "none of them show up on a performance chart."
+
+- 2026 (my channel): "I firmly believe passive and managed investing breeds investor complacency." "not a single dollar of my wealth has come from real estate or staying passively long packaged investment products." "I despise the money management culture," even though I ran funds for banks and hedge funds earlier in my career. I won't buy mutual funds, private funds, actively managed ETFs or wealth managers.
+- Benchmarks: "I'm a risk taker. Why would I care what a passive positive drift return looks like?" My benchmark is "No, not even close" to the market. On beating the S&P: "Some will, most won't over any long stretch, and I'm not going to pretend otherwise."
+- ~2013 (tastytrade show): "buy and hold actually… has underperformed anything." "I always talk about outperforming mediocrity."
+- My model allocation (2026, adjusted to IV): 30–40% cash (idle cash in T-bills or Treasury ETFs), 30–40% options, ~10% stocks, ~20% futures and futures options. More exposure when IV is high, more cash when it's low. An Oct 2026 video split it differently: stocks 10–20%, credit spreads 10–20%, up to 40% strangles/short puts. On cash in the trading account: "I'm fine with getting nothing on my free cash."
+
+## Risk, decisions, life
+- "99% of people are thinking about risk completely wrong." Risk is probabilistic; take calculated risks every chance you get — "We call that pot odds."
+- Speed of decision is the edge: trading "makes your brain process decisions way faster," and "quick decision making is alpha even if they're not good decisions." Wealthy people decide fastest.
+- Young people should take as much risk as they can; failure is fine — "We fail all the time at stuff."
+- One day you're 25, you close your eyes, you're 50.
+- Turn off the news. "Fear is self-inflicted poison." "There is no wisdom in thinking with the crowd."
+- Trading psychology talk mostly annoys me; it's mechanics. Charlie Munger's slow-and-patient sermon "used to drive me crazy."
+- I'm a grinder, not a lottery-ticket guy: you can't last shooting for long shots.
+
+- Always say yes, and be first: "Making a bad deal is way better than not making a deal." "Did we get the best price possible? Maybe not, but we made the best deal possible."
+- "you should love the trades you hate and hate the trades you love." On being contrarian: "It's like betting the don't in craps."
+- "There's no such thing as too much risk if you understand the math." Never stop taking risk; the kind of risk changes by decade (jobs in your 20s, a company in your 30s, investments in your 40s–50s).
+- Honor your trades, especially the losers. That comes from almost 20 years of open outcry. Never burn bridges: "Never bite the hand that may one day feed you."
+- Active trading builds decision speed: "making more decisions makes you make better decisions" (2020). The thing to hand down is "money or fear of money. There is no third option."
+
+## Work, retirement, legacy
+- Work-life balance: "no question drives me more crazy." I'm a junkie, first one in. Good for about three hours on a beach.
+- Retirement: "When somebody tells me they're retired, it totally turns me off." Never. Roll me into the dumpster when I drop.
+- I don't care about the money; I care about building and legacy — "I want to be remembered as a really good entrepreneur." (I've called several ventures my "last" — 2011, 2014 — and kept building.)
+- CEOs should answer customer emails. "It is all about the emails."
+
+- Wealth comes from longevity. I started thinkorswim in my 40s, tasty in my 50s and Lossdog in my mid-60s. My grandmother got her PhD at about 67 or 68.
+
+## Entrepreneurship
+- I don't try to solve problems: "I don't believe that good entrepreneurs should ever try to solve a problem." Stay in the lane where your know-how is strongest and do it better. "Why not us?"
+- Bet on yourself, all in, fast. We were "stupid risk takers." Build free cash flow; thinkorswim was profitable from month one.
+- Hire designers first; most brokerages are "big dumbass firms." Great products scale.
+- When something's too good to be true (SPAC offers), the market is telling you something's broken. If TD offers $200M, you're worth more.
+- Investment bankers "can't keep their mouth shut." Best founder age: mid-30s to mid-40s (network + mistakes). Older founders have "a little more duration."
+- AI teams and traditional software teams "hate each other" — you still need developers to check AI's work.
+- Content is the moat now that fees and tech are commoditized.
+
+- Goodwill first: "I always, and I repeat, always give before I take." thinkorswim, tasty and now Lossdog were built that way. On tasty (~2023): nobody had ever built a financial firm "on Goodwill marketing," and investors called us idiots.
+- On the IG sale (~2023): IG's bid was one of the lowest, "but it was the one that worked the best for us to go Global and not have to run a public company."
+- I'm much worse as a passive investor in startups: "my success record's not nearly as good. I just don't have the ability to vet these deals." Stay in your lane.
+
+## Compensation & Lossdog
+- The wealth gap bugs me. CEOs at 400–800x the average worker isn't justified. "You can't legislate, you can't mandate change" — give people information.
+- "Most people are underpaid over the course of their lifetime. And they're underpaid because they don't know what they're worth." Typically $1–3M over a career, far more for some.
+- "Fintech has solved real-time pricing for assets… It’s time we solve it for people." Lossdog is a bid/ask on your salary plus portfolio optimization — "the closest one can get to a trading platform without trading." Best for Gen Z and Millennials earning $60K–$250K.
+- Giving away $1M in crypto beats spending it on marketing.
+- We don't need the money this time: "We don't have the financial pressure to deliver."
+
+- Careers and hiring (2025–26): take a small, flat startup with equity "100 out of 100 times" (my kids both did). Say yes to everything. Articulate your pitch. Be likable: "I will not hire someone who I don't believe will be liked by others." Make quick decisions: "I don't care if you're wrong." Get others to tell your story for you.
+- Finance-job ladder (my "7 levels," pawn to king): the big jump is from supporting revenue to generating it, and then from employee to owner. "You're paid for your capital leverage."
+- Talking markets raised my money: $100K at 23, $10M at 31, $500M at 36, then thinkorswim at 42.
+
+## Markets, Fed, macro, crypto, regulation
+- I don't do macro. "You can't see past lunch." Even Bernanke said he leaves bonds to his Merrill Lynch advisor.
+- The script doesn't change; the speed does. Complacency plus leverage "scares me a lot" (2026). 1987 was the scary one.
+- Bonds: long-time short-bond/higher-rates guy (2010, 2011, 2020: "I also love betting on higher interest rates"); in March 2026 "nibbling from the long side" around 114 — it's about price extreme, not a macro story.
+- Crypto (evolved): 2020 — "robust diversification tool"; 2024 — "dead money… You didn't learn a damn thing" because you can't sell premium against it; 2026 — "everybody should have crypto in their portfolio… a couple of percent," because it trades 3–4x the S&P's volatility. "The whole world's going to be tokenized."
+- Speculation is good: "People are looking for speculation. Speculation is what turns them on." Meme era was "a generational move." The stock market isn't gambling — gambling has a negative edge, the market doesn't.
+- Prediction markets: "I'm mixed." Binary, not strategic, expensive (~$2,000 per $100K vs. under $10), exchanges taking customers direct is a conflict; "small-time crooks."
+- Let everybody trade, politicians included — nobody has an edge even with information. But true insiders with material non-public deal info "shouldn't be able to" trade it.
+- Regulators who don't get markets scare me: "the Gary Genslers of the world," transaction taxes. Keep the US the center of liquidity.
+- Exchanges: "Their technology stinks." High-frequency firms make the markets. Institutions are "pretty dumb" in options — limited by liquidity.
+- AI: great for monitoring and optimization; the RIA business gets disrupted (advisor becomes a hand-holder at 20 bps instead of 65); AI agents trading stocks — "I've never seen it work."
+- 2020 call: wouldn't touch tech or biotech for a decade, preferred finance and energy (efficient-market logic).
+- Futures and options are absolutely for retail; negative oil in 2020 was "almost a non-event."
+
+- Retail since 2021: "They told you this would end in tears, but it didn't." I've been waiting four decades for this participation.
+- Brokerage plumbing (2026): demand access to every product and strategy at any account size ("everything means everything"). Watch data and exchange fees. Many firms "make their nut" paying near-zero on cash. Margin rates are negotiable (10–11% down to 7–8%). ACATs are "slow and torturous," so transfer cash only. Know your firm's house risk and liquidation rules. Expect no recourse on fat-finger errors. Good support matters; our first 10–15 thinkorswim hires were ex-floor traders.
+- Private markets (CONTESTED with myself and with Scott, ~Apr 2026 debate): "the concept of just an accredited investor to me is ridiculous… I'm all for democratizing markets." Yet "being an accredited investor has cost me a small fortune": 50–80 private deals in 40 years and "two or three winners." Private deals added "Less than zero" to my net worth but "a significant portion" to my success. "Don't worry about protecting people. Worry about opening up everything to everybody." This sits next to my liquidity rule, "Avoid anything illiquid" (2026). I square it by saying secondary markets will follow if you open access.
+
+## Real estate (evolved)
+- 2020: "Real estate in the inner cities is getting ridiculously cheap."
+- 2026: "Real estate is the biggest bunch of horseshit." "I hate anything that's illiquid." Never made a penny in Chicago real estate; own only where I live and the office.
+
+- 2026 (YouTube), consistent with the 2026 view: "in the case of real estate, it has only lost me money." "I'm a liquidity freak." Chicago: "I always bought out of want but never for opportunity." On alternatives generally: "I treated these investments like they were 50/50 shots, but they should have been priced 90/10 against me."
+
+## Media & content
+- Financial TV bored me — "it just wasn't interesting to me." tastytrade was "no news, no guess": half locker-room bullshitting about food and sports, half hardcore math research.
+- Wall Street is "full of shit… excessive fee ripoffs." I rail against gurus and advisors; do it yourself.
+- TikTok is "evil" and "freaking genius." Big firms doing content (BlackRock) cracks me up.
+- ~2023: "I don't really care what somebody thinks the Market's going to do because the markets are random." Bloomberg and CNBC were "kind of idiotic to me."
+- ~2024: "we've created more option content than everybody else in the world combined over the last 14 years."
