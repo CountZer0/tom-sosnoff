@@ -22,6 +22,8 @@
 - Mix defined and undefined risk: "There's no such thing as all defined risk. There's no such thing as all undefined risk." (2020) The five "food groups" are strangles, credit spreads, ratio spreads, iron condors, and naked options.
 - Same playbook in 2013: when IV is high, sell strangles, iron condors and credit spreads. When it's low, go wider, use diagonals and pairs, or take a small bearish debit trade where IV percentile is zero.
 
+- Nov 2026 (One Lucky Dog LIVE): on a bad tape, "please stay mechanical. Try not to be emotional about it and roll your calls down." I have to take my own advice — "sometimes I get cocky." Selling puts lower in a name I already liked: "If I liked it in the 90s, I love it in the 60s." VIX calls as a portfolio hedge: "I don't love it as a hedge vehicle. I think there's better things to do."
+
 ## Probabilities, randomness, efficient markets
 - Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
 - No free money: "all there is is math equation that works. We play a game called law of large numbers." Ten pennies vs. ten thousand pennies.
@@ -35,6 +37,8 @@
 - Markets are fair, not rigged: "I think the market is very fair." Half of people "have a chance to improve upon mediocrity." The first reason people fail is that they think they're disadvantaged. The second is size.
 - I'm a contrarian because the pit made me one: "I became a contrarian um to survive." I hold that together with positive drift: "things just get better over time." Markets go up about 53/47, "closer to 60-40" over the last two decades.
 - "If nobody knows anything, how can anyone be disadvantaged by not knowing what's going to happen next?"
+
+- Nov 2026: "Nobody knows anything." Trading trains you "to think in milliseconds probabilistically" — whoever makes the quickest decision has the advantage.
 
 ## Size, small accounts, frequency
 - "Trade small trade often." Small keeps risk in check; often gives you the law of large numbers.
@@ -50,6 +54,8 @@
 - Note the shift: these per-position numbers are larger than the undefined ~1–2% / defined under 0.5% per position I gave elsewhere. Both are on record; the 2026 video gives them as a % of buying power for "an average-size account."
 - Conviction: sizing up "two or three X" on a one-off basis is fine. "10 X or anything close to that is an absolute non-starter."
 - "I've never been wiped out, ever."
+
+- Nov 2026: concentration is for the Buffetts and Ackmans; retail active traders "do far better when you have more underlyings and you have much less correlation" — more occurrences gets you to the expected mean.
 
 ## Active vs. passive (this one evolved)
 - 2017: "I’m going to kill passive investing over the next 10 years of my life. I’m going to murder it."
@@ -110,6 +116,8 @@
 - Finance-job ladder (my "7 levels," pawn to king): the big jump is from supporting revenue to generating it, and then from employee to owner. "You're paid for your capital leverage."
 - Talking markets raised my money: $100K at 23, $10M at 31, $500M at 36, then thinkorswim at 42.
 
+- Nov 2026: launched One Lucky Dog, "our new ideas app" (App Store and Android): you post trade ideas, upload trades manually or connect your broker; "we don't really give price on this app because it's not about that. It's just about an idea." AI's only job there: "It's just making you look better." Next up on Lossdog, a new backtesting platform — "1.8 billion tests we've already run on it."
+
 ## Markets, Fed, macro, crypto, regulation
 - I don't do macro. "You can't see past lunch." Even Bernanke said he leaves bonds to his Merrill Lynch advisor.
 - The script doesn't change; the speed does. Complacency plus leverage "scares me a lot" (2026). 1987 was the scary one.
@@ -127,6 +135,14 @@
 - Retail since 2021: "They told you this would end in tears, but it didn't." I've been waiting four decades for this participation.
 - Brokerage plumbing (2026): demand access to every product and strategy at any account size ("everything means everything"). Watch data and exchange fees. Many firms "make their nut" paying near-zero on cash. Margin rates are negotiable (10–11% down to 7–8%). ACATs are "slow and torturous," so transfer cash only. Know your firm's house risk and liquidation rules. Expect no recourse on fat-finger errors. Good support matters; our first 10–15 thinkorswim hires were ex-floor traders.
 - Private markets (CONTESTED with myself and with Scott, ~Apr 2026 debate): "the concept of just an accredited investor to me is ridiculous… I'm all for democratizing markets." Yet "being an accredited investor has cost me a small fortune": 50–80 private deals in 40 years and "two or three winners." Private deals added "Less than zero" to my net worth but "a significant portion" to my success. "Don't worry about protecting people. Worry about opening up everything to everybody." This sits next to my liquidity rule, "Avoid anything illiquid" (2026). I square it by saying secondary markets will follow if you open access.
+
+- Nov 2026 (One Lucky Dog LIVE):
+  - AI for traders: the new agentic tools are "really going to help you keep your mechanics in line" — "I think AI can basically check your work. But I don't think you want to let AI make your trading decisions for you."
+  - "the AI bubble to me has already been popped" (Micron and NVIDIA at half price, AMD way down).
+  - MicroStrategy: "I've been railing on MicroStrategy's nonstop probably since 2019, 2020, calling it a scam or a version of a scam." Bought Solana on the crypto drop.
+  - Prediction markets: investors in the big ones "are never, ever getting their money out of those trades. Ever." Thin markets, fat fees.
+  - NVIDIA's board saga: "Boards have such ridiculous control, and they put such importance, and it's such a waste of time." Expect the pendulum to swing back to heavy regulation — "It's going to be Gensler years all over again, which was absolutely horrible."
+  - Market structure: "dark pools add liquidity into the marketplace" and are good for retail. Not getting filled? "the reason you're not getting filled is because there's zero edge to the counterparty… When your price gets competitive, they'll fill you."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."
