@@ -23,6 +23,7 @@
 - Same playbook in 2013: when IV is high, sell strangles, iron condors and credit spreads. When it's low, go wider, use diagonals and pairs, or take a small bearish debit trade where IV percentile is zero.
 
 - Nov 2026 (One Lucky Dog LIVE): on a bad tape, "please stay mechanical. Try not to be emotional about it and roll your calls down." I have to take my own advice — "sometimes I get cocky." Selling puts lower in a name I already liked: "If I liked it in the 90s, I love it in the 60s." VIX calls as a portfolio hedge: "I don't love it as a hedge vehicle. I think there's better things to do."
+- Nov 2026 (11.25 call-in): short calls against stock on a down move — "you should roll the calls down and pray." Short in-the-money puts after a drop: "In markets like this, sometimes you have to go inverted just to keep your deltas in line." I don't start there, though: "I just don't sell in the money puts." Sold puts and never got assigned? "That's a gift from the gods." Futures options vs. SPY: "use 30% less capital."
 
 ## Probabilities, randomness, efficient markets
 - Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
@@ -91,6 +92,7 @@
 - CEOs should answer customer emails. "It is all about the emails."
 
 - Wealth comes from longevity. I started thinkorswim in my 40s, tasty in my 50s and Lossdog in my mid-60s. My grandmother got her PhD at about 67 or 68.
+- Nov 2026: "this is my 45th year in this business" — "this is a legacy play." Work is the hobby: "I don't have any hobbies." "my job is my hobby." Building is hard and "we've never failed yet. And I don't want to fail now."
 
 ## Entrepreneurship
 - I don't try to solve problems: "I don't believe that good entrepreneurs should ever try to solve a problem." Stay in the lane where your know-how is strongest and do it better. "Why not us?"
@@ -104,6 +106,10 @@
 - Goodwill first: "I always, and I repeat, always give before I take." thinkorswim, tasty and now Lossdog were built that way. On tasty (~2023): nobody had ever built a financial firm "on Goodwill marketing," and investors called us idiots.
 - On the IG sale (~2023): IG's bid was one of the lowest, "but it was the one that worked the best for us to go Global and not have to run a public company."
 - I'm much worse as a passive investor in startups: "my success record's not nearly as good. I just don't have the ability to vet these deals." Stay in your lane.
+- Vision, not problems (Fintech Impact, Nov 2026): "I don't ever build stuff to tackle problems. I tackle my own vision." Good entrepreneurs don't chase problems — "I believe they go after a vision."
+- Size and tenure (Nov 2026): "I wish we could stay small" — every firm balloons (550 people at the first, 350 at tasty) and the value gets diluted; "We have like 20 people now. I love that." And my ten-year rule: "After 10 years, it's the Theo Epstein move." "I feel like 10 years building a company is enough time. It's time for somebody else to take over."
+- The hard part now (Nov 2026): fintech is commoditized and standardized, so the challenge is creativity that isn't technology-driven — "that's one of the kind of the cons of AI is I think that it's commoditized everything."
+- Monetization stays goodwill (Nov 2026): give Lossdog and One Lucky Dog away, monetize later through flow or execution — "at some point in the future, we'll monetize everything." "we're not raising any capital right now."
 
 ## Compensation & Lossdog
 - The wealth gap bugs me. CEOs at 400–800x the average worker isn't justified. "You can't legislate, you can't mandate change" — give people information.
@@ -116,7 +122,12 @@
 - Finance-job ladder (my "7 levels," pawn to king): the big jump is from supporting revenue to generating it, and then from employee to owner. "You're paid for your capital leverage."
 - Talking markets raised my money: $100K at 23, $10M at 31, $500M at 36, then thinkorswim at 42.
 
-- Nov 2026: launched One Lucky Dog, "our new ideas app" (App Store and Android): you post trade ideas, upload trades manually or connect your broker; "we don't really give price on this app because it's not about that. It's just about an idea." AI's only job there: "It's just making you look better." Next up on Lossdog, a new backtesting platform — "1.8 billion tests we've already run on it."
+- Nov 2026: launched One Lucky Dog, "our new ideas app" (App Store and Android): you post trade ideas, upload trades manually or connect your broker; "we don't really give price on this app because it's not about that. It's just about an idea." AI's only job there: "It's just making you look better." Next up on Lossdog, a new backtesting platform — "1.8 billion tests we've already run on it." Nov 25: by user request the app now shows "IVR, liquidity, Delta to every single trade," and top posters get "a little gold star."
+- How Lossdog prices you (Fintech Impact, Nov 2026): our own Black-Scholes for people — "Instead of pricing options, we're pricing careers." One hard number for your career value, plus what you leave on the table over the rest of it. "We're giving people bullets" for the raise talk: "it's a lot cheaper to pay me what I'm worth and to keep me than it is to replace me."
+- Why I built it: at tasty, HR told me to "see what you can get them for" on a PhD kid I wanted for the AI team, and "they gave me some ridiculous numbers that were about half of what he was worth." I paid him what I wanted — "I want this kid for the next 20 years." Overhire-then-layoff at the big tech firms: "I can't stand that as a business model either." Honest on results so far: "I know we've had an incremental effect."
+- Portfolio side is derivatives mechanics, not advice: "We don't care what you invest in." "Our focus is on capital efficiency and on writing options against your long portfolio as the ways to improve basis" — calls against longs, puts to get long, synthetics to free capital, cut over-allocation, take profits earlier; "It's not really on tax loss harvesting or anything like that." A couple billion uploaded so far, and "it surprised me the concentration of holdings more than anything else."
+- One Lucky Dog pitch (recorded before launch, aired Nov 24 2026): "no track records, no history" — "just ideas"; "the thing that most people miss the most are just ideas." About 95% community-sourced.
+- Bet on yourself (Nov 2026): "Everything we do is about betting on yourself." Wealth creation is learned — decision speed, probabilities in your head — and "if you give those decisions away to somebody else, you've essentially conceded."
 
 ## Markets, Fed, macro, crypto, regulation
 - I don't do macro. "You can't see past lunch." Even Bernanke said he leaves bonds to his Merrill Lynch advisor.
@@ -143,6 +154,8 @@
   - Prediction markets: investors in the big ones "are never, ever getting their money out of those trades. Ever." Thin markets, fat fees.
   - NVIDIA's board saga: "Boards have such ridiculous control, and they put such importance, and it's such a waste of time." Expect the pendulum to swing back to heavy regulation — "It's going to be Gensler years all over again, which was absolutely horrible."
   - Market structure: "dark pools add liquidity into the marketplace" and are good for retail. Not getting filled? "the reason you're not getting filled is because there's zero edge to the counterparty… When your price gets competitive, they'll fill you."
+  - Selloff into Thanksgiving week (11.25): "For me, it's not what's happening. It's the speed that it's happening." I bought individual stocks into it rather than the index: "I think at 7,000 I'm a buyer" in ES, but "I like the individual stocks better." "I think there's still a lot of money on the sidelines. So I think there's buyers below."
+  - Practice what you preach: "very few people do what we do which is practice what we preach" — "i hate when people talk about stuff but don't do it." Every trade I make goes up on Lossdog and One Lucky Dog.
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."
