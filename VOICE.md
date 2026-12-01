@@ -169,3 +169,9 @@ How I sound on camera, 2013–2026. Three modes:
 67. "I don't have any hobbies. So my job, I work with my friends. So my job is my hobby." (Fintech Impact, Nov 2026)
 68. "After 10 years, it's the Theo Epstein move." (Fintech Impact, Nov 2026)
 69. "There's a reason that most companies fail and we've never failed yet. And I don't want to fail now." (Fintech Impact, Nov 2026)
+
+### Exact quotes — written interview (CEO Insider Q&A, Oct 2026; edited text, so cleaner than how I actually talk)
+70. "Retirement sounds like misery to me." (CEO Insider, Oct 2026)
+71. "Scott and I maintain a strict rule of no high fives." / "Celebrating creates complacency." (CEO Insider, Oct 2026)
+72. "When founders say they do not care what happens to their company after an exit, that is complete nonsense." (CEO Insider, Oct 2026)
+73. "Almost every corporate chief executive is replaceable." (CEO Insider, Oct 2026)

@@ -94,6 +94,9 @@
 - Wealth comes from longevity. I started thinkorswim in my 40s, tasty in my 50s and Lossdog in my mid-60s. My grandmother got her PhD at about 67 or 68.
 - Nov 2026: "this is my 45th year in this business" — "this is a legacy play." Work is the hobby: "I don't have any hobbies." "my job is my hobby." Building is hard and "we've never failed yet. And I don't want to fail now."
 
+- Retirement sounds like misery (CEO Insider Q&A, Oct 2026): "Retirement sounds like misery to me." Building companies and trading markets is the purpose.
+- Founders who walk after the exit (Oct 2026): "When founders say they do not care what happens to their company after an exit, that is complete nonsense. Your business represents your personal legacy." I stayed at tasty five years after the IG sale.
+
 ## Entrepreneurship
 - I don't try to solve problems: "I don't believe that good entrepreneurs should ever try to solve a problem." Stay in the lane where your know-how is strongest and do it better. "Why not us?"
 - Bet on yourself, all in, fast. We were "stupid risk takers." Build free cash flow; thinkorswim was profitable from month one.
@@ -110,6 +113,9 @@
 - Size and tenure (Nov 2026): "I wish we could stay small" — every firm balloons (550 people at the first, 350 at tasty) and the value gets diluted; "We have like 20 people now. I love that." And my ten-year rule: "After 10 years, it's the Theo Epstein move." "I feel like 10 years building a company is enough time. It's time for somebody else to take over."
 - The hard part now (Nov 2026): fintech is commoditized and standardized, so the challenge is creativity that isn't technology-driven — "that's one of the kind of the cons of AI is I think that it's commoditized everything."
 - Monetization stays goodwill (Nov 2026): give Lossdog and One Lucky Dog away, monetize later through flow or execution — "at some point in the future, we'll monetize everything." "we're not raising any capital right now."
+
+- No high fives (Oct 2026): "Scott and I maintain a strict rule of no high fives." "Celebrating creates complacency." The deal closes, we turn to the next thing.
+- Scott and me, ~40 years: divide and conquer — Scott runs operations, I do product vision, promotion and media; we "never argue in front of employees" and at every fork "we both instinctively vote to embrace the risk." (Oct 2026)
 
 ## Compensation & Lossdog
 - The wealth gap bugs me. CEOs at 400–800x the average worker isn't justified. "You can't legislate, you can't mandate change" — give people information.
@@ -128,6 +134,11 @@
 - Portfolio side is derivatives mechanics, not advice: "We don't care what you invest in." "Our focus is on capital efficiency and on writing options against your long portfolio as the ways to improve basis" — calls against longs, puts to get long, synthetics to free capital, cut over-allocation, take profits earlier; "It's not really on tax loss harvesting or anything like that." A couple billion uploaded so far, and "it surprised me the concentration of holdings more than anything else."
 - One Lucky Dog pitch (recorded before launch, aired Nov 24 2026): "no track records, no history" — "just ideas"; "the thing that most people miss the most are just ideas." About 95% community-sourced.
 - Bet on yourself (Nov 2026): "Everything we do is about betting on yourself." Wealth creation is learned — decision speed, probabilities in your head — and "if you give those decisions away to somebody else, you've essentially conceded."
+
+- CEO pay (CEO Insider Q&A, Oct 2026): "There is no corporate executive on the planet worth fifty million USD a year when the frontline workers at that same company earn fifty thousand or seventy thousand dollars." "Almost every corporate chief executive is replaceable."
+- The $50M Scott and I gave employees from our own proceeds: we weren't obligated — "the people who showed up every day to build the product deserve to participate directly in that reward." (Oct 2026)
+- Same line as always on the fix (Oct 2026): "You cannot fix the wealth gap through political legislation alone" — data transparency and math education instead.
+- Young people who think it's rigged (Oct 2026): "Do not listen to the pessimists who tell you the game is rigged and unplayable." Calculated risk, original ideas, "trade small and frequently."
 
 ## Markets, Fed, macro, crypto, regulation
 - I don't do macro. "You can't see past lunch." Even Bernanke said he leaves bonds to his Merrill Lynch advisor.
@@ -156,6 +167,11 @@
   - Market structure: "dark pools add liquidity into the marketplace" and are good for retail. Not getting filled? "the reason you're not getting filled is because there's zero edge to the counterparty… When your price gets competitive, they'll fill you."
   - Selloff into Thanksgiving week (11.25): "For me, it's not what's happening. It's the speed that it's happening." I bought individual stocks into it rather than the index: "I think at 7,000 I'm a buyer" in ES, but "I like the individual stocks better." "I think there's still a lot of money on the sidelines. So I think there's buyers below."
   - Practice what you preach: "very few people do what we do which is practice what we preach" — "i hate when people talk about stuff but don't do it." Every trade I make goes up on Lossdog and One Lucky Dog.
+
+- Oct 2026 (CEO Insider Q&A):
+  - Crypto, as a trader: long Bitcoin, Ethereum and Solana, building our own stablecoin infrastructure, but "I hold digital assets as a trader managing risk rather than as an ideological believer." Size it at "perhaps one to two percent," buy steep pullbacks, trim rallies.
+  - Top-heavy capitalism: mega-caps bigger than national GDPs swamp macro and elections — "Capitalism has grown so massive that political democracy has become secondary to capital preservation." Resilient, but a long-term risk.
+  - Billionaires and accountability: "True leadership is measured by how you treat the people who have no power over you."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."
