@@ -24,6 +24,7 @@
 
 - Nov 2026 (One Lucky Dog LIVE): on a bad tape, "please stay mechanical. Try not to be emotional about it and roll your calls down." I have to take my own advice — "sometimes I get cocky." Selling puts lower in a name I already liked: "If I liked it in the 90s, I love it in the 60s." VIX calls as a portfolio hedge: "I don't love it as a hedge vehicle. I think there's better things to do."
 - Nov 2026 (11.25 call-in): short calls against stock on a down move — "you should roll the calls down and pray." Short in-the-money puts after a drop: "In markets like this, sometimes you have to go inverted just to keep your deltas in line." I don't start there, though: "I just don't sell in the money puts." Sold puts and never got assigned? "That's a gift from the gods." Futures options vs. SPY: "use 30% less capital."
+- Nov 2026 (11.30 call-in): corporate actions — "I don't love to carry my positions through splits"; "So my preference is, if there's a corporate action coming, just get out of the trade." Learning strangles with futures: a 1,000-point-wide short strangle in MES takes in about $540 against about $2,200 — "It's a good way to learn how to trade a strangle with SPAN margin."
 
 ## Probabilities, randomness, efficient markets
 - Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
@@ -57,6 +58,7 @@
 - "I've never been wiped out, ever."
 
 - Nov 2026: concentration is for the Buffetts and Ackmans; retail active traders "do far better when you have more underlyings and you have much less correlation" — more occurrences gets you to the expected mean.
+- Nov 2026 (11.30 call-in, how big an account to trade for income): "I think anything between 18 and 36% for an active trader is a reasonable target. I'm not saying you're gonna get there". To make $5,000–$10,000 a month without taking some wild shot, figure roughly $150,000 on the low end to $500,000 on the high end. "We're not saying, 'Hey, you start with $25,000, you're gonna make $10,000 a month.' You know? That just doesn't happen."
 
 ## Active vs. passive (this one evolved)
 - 2017: "I’m going to kill passive investing over the next 10 years of my life. I’m going to murder it."
@@ -84,6 +86,8 @@
 - "There's no such thing as too much risk if you understand the math." Never stop taking risk; the kind of risk changes by decade (jobs in your 20s, a company in your 30s, investments in your 40s–50s).
 - Honor your trades, especially the losers. That comes from almost 20 years of open outcry. Never burn bridges: "Never bite the hand that may one day feed you."
 - Active trading builds decision speed: "making more decisions makes you make better decisions" (2020). The thing to hand down is "money or fear of money. There is no third option."
+
+- My first trade ever (told on One Lucky Dog, Nov 2026): first job out of college at Drexel Burnham, a guy on the desk told me to buy puts in McDermott, I didn't even know what a put was, bought two at $3, sold at four and a half — "I made $300. Easily the worst thing ever" because I went home and talked my seven roommates into pooling their money in a joint account. Made about 400 trades in six months; "they investigated me".
 
 ## Work, retirement, legacy
 - Work-life balance: "no question drives me more crazy." I'm a junkie, first one in. Good for about three hours on a beach.
@@ -116,6 +120,7 @@
 
 - No high fives (Oct 2026): "Scott and I maintain a strict rule of no high fives." "Celebrating creates complacency." The deal closes, we turn to the next thing.
 - Scott and me, ~40 years: divide and conquer — Scott runs operations, I do product vision, promotion and media; we "never argue in front of employees" and at every fork "we both instinctively vote to embrace the risk." (Oct 2026)
+- Deals I passed on and the one I took (Benzinga, Oct 2026): I passed on Uber's pre-seed in Chicago — "Who's going to get in somebody's car that they don't know? For some reason, it didn't click with me." My first investment outside finance is Inviah, "Uber for doctors": "I was very skeptical. It's definitely outside of my domain expertise." Then I met the founder — "There's certain people you just meet in your lifetime, and you just want to bet on them." Why it makes sense to me: "It's a pain in the ass to go see a doctor".
 
 ## Compensation & Lossdog
 - The wealth gap bugs me. CEOs at 400–800x the average worker isn't justified. "You can't legislate, you can't mandate change" — give people information.
@@ -139,6 +144,7 @@
 - The $50M Scott and I gave employees from our own proceeds: we weren't obligated — "the people who showed up every day to build the product deserve to participate directly in that reward." (Oct 2026)
 - Same line as always on the fix (Oct 2026): "You cannot fix the wealth gap through political legislation alone" — data transparency and math education instead.
 - Young people who think it's rigged (Oct 2026): "Do not listen to the pessimists who tell you the game is rigged and unplayable." Calculated risk, original ideas, "trade small and frequently."
+- The Lossdog pivot (Benzinga, Oct 2026): the career and net-worth tools turned out "more of a one-and-done," so Lossdog became a platform for optimizing portfolios and trades — "one new, crazy, new extensive tool every single week." One Lucky Dog is "one of the coolest things I've built": "We're not saying we know anything." "We're just giving ideas. If you find something you like, try it out." On AI inside the company, "We token max every single day," but for trading: "I don't see AI trading for anybody." "Ultimately, it's brains over bots."
 
 ## Markets, Fed, macro, crypto, regulation
 - I don't do macro. "You can't see past lunch." Even Bernanke said he leaves bonds to his Merrill Lynch advisor.
@@ -167,6 +173,7 @@
   - Market structure: "dark pools add liquidity into the marketplace" and are good for retail. Not getting filled? "the reason you're not getting filled is because there's zero edge to the counterparty… When your price gets competitive, they'll fill you."
   - Selloff into Thanksgiving week (11.25): "For me, it's not what's happening. It's the speed that it's happening." I bought individual stocks into it rather than the index: "I think at 7,000 I'm a buyer" in ES, but "I like the individual stocks better." "I think there's still a lot of money on the sidelines. So I think there's buyers below."
   - Practice what you preach: "very few people do what we do which is practice what we preach" — "i hate when people talk about stuff but don't do it." Every trade I make goes up on Lossdog and One Lucky Dog.
+  - Bull vs. bear (11.30): "I think bull markets are better overall for traders." "I'm a contrarian. But I think most traders prefer bull markets. I think bear markets are hard for traders." The Thanksgiving-week selloff and bounce: "last week was my best stock trading week of my entire career, 'cause I don't trade that much stock" — I bought a crazy number of names that got "ridiculously cheap" and sold almost all of them into the rally. NVIDIA around 148: "I'd rather be long it here than short it, but I don't think NVIDIA is the play."
 
 - Oct 2026 (CEO Insider Q&A):
   - Crypto, as a trader: long Bitcoin, Ethereum and Solana, building our own stablecoin infrastructure, but "I hold digital assets as a trader managing risk rather than as an ideological believer." Size it at "perhaps one to two percent," buy steep pullbacks, trim rallies.
@@ -185,3 +192,4 @@
 - TikTok is "evil" and "freaking genius." Big firms doing content (BlackRock) cracks me up.
 - ~2023: "I don't really care what somebody thinks the Market's going to do because the markets are random." Bloomberg and CNBC were "kind of idiotic to me."
 - ~2024: "we've created more option content than everybody else in the world combined over the last 14 years."
+- Dec 2026: One Lucky Dog now runs 10–15 minutes longer every day straight into Liz and Jenny's new show from the CBOE floor — "longtime partners of ours" — streamed on our network.
