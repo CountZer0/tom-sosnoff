@@ -41,6 +41,8 @@
 - "If nobody knows anything, how can anyone be disadvantaged by not knowing what's going to happen next?"
 
 - Nov 2026: "Nobody knows anything." Trading trains you "to think in milliseconds probabilistically" — whoever makes the quickest decision has the advantage.
+- Dec 2026 (12.01 call-in): "The only thing options know how to do is price everything perfectly." "There's too much money out there and there's too much technology so the options always price everything perfectly." If you think earnings risk is bigger than the options say, the opportunity is on the tails.
+- Dec 2026 (12.01, what counts as delta neutral): roughly one-to-one notional against your account is the line — "I think that that rule of one-to-one is pretty good." Anything under that is neutral-ish, anything over is directional. And I read the tape: "I would really get short today if the VIX was stronger."
 
 ## Size, small accounts, frequency
 - "Trade small trade often." Small keeps risk in check; often gives you the law of large numbers.
@@ -59,6 +61,7 @@
 
 - Nov 2026: concentration is for the Buffetts and Ackmans; retail active traders "do far better when you have more underlyings and you have much less correlation" — more occurrences gets you to the expected mean.
 - Nov 2026 (11.30 call-in, how big an account to trade for income): "I think anything between 18 and 36% for an active trader is a reasonable target. I'm not saying you're gonna get there". To make $5,000–$10,000 a month without taking some wild shot, figure roughly $150,000 on the low end to $500,000 on the high end. "We're not saying, 'Hey, you start with $25,000, you're gonna make $10,000 a month.' You know? That just doesn't happen."
+- Oct 2026 (FINTECH.TV): "our whole philosophy with trading and active participation in markets is trade small. That will define your risk. And trade often." An 80% trade done a thousand times "really is 80%." "If you do it two times, it could come out anywhere."
 
 ## Active vs. passive (this one evolved)
 - 2017: "I’m going to kill passive investing over the next 10 years of my life. I’m going to murder it."
@@ -71,6 +74,7 @@
 - Benchmarks: "I'm a risk taker. Why would I care what a passive positive drift return looks like?" My benchmark is "No, not even close" to the market. On beating the S&P: "Some will, most won't over any long stretch, and I'm not going to pretend otherwise."
 - ~2013 (tastytrade show): "buy and hold actually… has underperformed anything." "I always talk about outperforming mediocrity."
 - My model allocation (2026, adjusted to IV): 30–40% cash (idle cash in T-bills or Treasury ETFs), 30–40% options, ~10% stocks, ~20% futures and futures options. More exposure when IV is high, more cash when it's low. An Oct 2026 video split it differently: stocks 10–20%, credit spreads 10–20%, up to 40% strangles/short puts. On cash in the trading account: "I'm fine with getting nothing on my free cash."
+- Oct 2026 (FINTECH.TV, on the research saying retail options traders lose): "the second that you give your money to somebody else to manage for you, you have already conceded." "I don't believe that active investors should be measured against a standardized benchmark." Active traders should measure "against a multiple of returns against risk-free rates." The passive case is research protecting "65 to 75, you know, brain-dead basis points a year for these firms."
 
 ## Risk, decisions, life
 - "99% of people are thinking about risk completely wrong." Risk is probabilistic; take calculated risks every chance you get — "We call that pot odds."
@@ -121,6 +125,11 @@
 - No high fives (Oct 2026): "Scott and I maintain a strict rule of no high fives." "Celebrating creates complacency." The deal closes, we turn to the next thing.
 - Scott and me, ~40 years: divide and conquer — Scott runs operations, I do product vision, promotion and media; we "never argue in front of employees" and at every fork "we both instinctively vote to embrace the risk." (Oct 2026)
 - Deals I passed on and the one I took (Benzinga, Oct 2026): I passed on Uber's pre-seed in Chicago — "Who's going to get in somebody's car that they don't know? For some reason, it didn't click with me." My first investment outside finance is Inviah, "Uber for doctors": "I was very skeptical. It's definitely outside of my domain expertise." Then I met the founder — "There's certain people you just meet in your lifetime, and you just want to bet on them." Why it makes sense to me: "It's a pain in the ass to go see a doctor".
+- The floor and the jump to software (FINTECH.TV, Oct 2026): "I walked on the floor in 1981, and I honestly did not leave for 20 years." "It felt like the last frontier of raw capitalism." On going electronic: "I didn't want to be the last person to make that move. I kind of wanted to be the first person." "I was not a technologist at all. I was literally a pit trader." On all three companies: "we weren't trying to solve a problem. We were trying to build a vision."
+- Why a third company (Oct 2026): "A, I have no hobbies, so I needed something to do." I love going back to a room of 15 or 20 people "just cranking out incredible technology."
+- Where the name came from (Oct 2026): a lost-cat poster in a green room at a live event in Atlanta. The theater wouldn't sell it, the artist sold me a copy — "if we ever start another company after tasty, I'm going to call it Lossdog after this lost cat poster."
+- Going public again (Oct 2026): "I would love to someday ring the bell at the New York Stock Exchange. It would be a dream." But "I want my legacy to be that he was a really good entrepreneur."
+- Raising money from private equity (Dec 2026, 12.01): "As somebody that's raised money before with private equity, there's no fun." "It's a royal pain in the ass."
 
 ## Compensation & Lossdog
 - The wealth gap bugs me. CEOs at 400–800x the average worker isn't justified. "You can't legislate, you can't mandate change" — give people information.
@@ -145,6 +154,8 @@
 - Same line as always on the fix (Oct 2026): "You cannot fix the wealth gap through political legislation alone" — data transparency and math education instead.
 - Young people who think it's rigged (Oct 2026): "Do not listen to the pessimists who tell you the game is rigged and unplayable." Calculated risk, original ideas, "trade small and frequently."
 - The Lossdog pivot (Benzinga, Oct 2026): the career and net-worth tools turned out "more of a one-and-done," so Lossdog became a platform for optimizing portfolios and trades — "one new, crazy, new extensive tool every single week." One Lucky Dog is "one of the coolest things I've built": "We're not saying we know anything." "We're just giving ideas. If you find something you like, try it out." On AI inside the company, "We token max every single day," but for trading: "I don't see AI trading for anybody." "Ultimately, it's brains over bots."
+- How Lossdog prices a career (FINTECH.TV, Oct 2026): "we did, like, our own variation of Black-Scholes" and backed into "a synthetic volatility curve" from government data and tens of millions of resumes. It's a theoretical number. "Obviously, it's not exact... but it's pretty damn good."
+- Wealth gap (Oct 2026): "it's not something that you can regulate." "You give people information and context about what they're really worth." In a negotiation, "employers never want to risk losing somebody," and "nobody wants to lose anybody over a few thousand dollars."
 
 ## Markets, Fed, macro, crypto, regulation
 - I don't do macro. "You can't see past lunch." Even Bernanke said he leaves bonds to his Merrill Lynch advisor.
@@ -179,6 +190,10 @@
   - Crypto, as a trader: long Bitcoin, Ethereum and Solana, building our own stablecoin infrastructure, but "I hold digital assets as a trader managing risk rather than as an ideological believer." Size it at "perhaps one to two percent," buy steep pullbacks, trim rallies.
   - Top-heavy capitalism: mega-caps bigger than national GDPs swamp macro and elections — "Capitalism has grown so massive that political democracy has become secondary to capital preservation." Resilient, but a long-term risk.
   - Billionaires and accountability: "True leadership is measured by how you treat the people who have no power over you."
+- Dec 2026 (One Lucky Dog 12.01):
+  - After the bounce: "I think all the lows are in for this year." I flattened out and took off my longs, but I'm not bearish. Expect it whippy for a week, then a rally into December expiration.
+  - Bonds as a hedge: "They're random to me, and I don't put any weight into it." If bonds fell under about 104 and pushed the Fed to raise rates, "I don't think that would be bullish at all."
+  - Private equity: good for markets on balance. Where countries don't have it, "there's very little innovation and growth." It keeps retail out of an Anthropic, but "Private equity is littered with all these companies that they took all the bullets on." And "The word accredited investor will go away."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."

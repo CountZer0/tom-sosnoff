@@ -186,3 +186,17 @@ How I sound on camera, 2013–2026. Three modes:
 80. "Who's going to get in somebody's car that they don't know? For some reason, it didn't click with me." (Benzinga, Oct 2026, on passing on Uber)
 81. "I don't see AI trading for anybody." / "Ultimately, it's brains over bots." (Benzinga, Oct 2026)
 82. "It's a pain in the ass to go see a doctor" (Benzinga, Oct 2026)
+
+### Exact quotes — TV interview (FINTECH.TV with Kristin Myers, Oct 2026; speaker-labeled transcript)
+83. "Well, you know, you're taking me in the Wayback Machine, when dinosaurs roamed the Earth." (FINTECH.TV, Oct 2026)
+84. "I was not a technologist at all. I was literally a pit trader." (FINTECH.TV, Oct 2026)
+85. "Well, first of all, A, I have no hobbies, so I needed something to do." (FINTECH.TV, Oct 2026, on why a third company)
+86. "Obviously, it's not exact, and it depends on a bunch of different things, but it's pretty damn good." (FINTECH.TV, Oct 2026)
+87. "So I would take anybody that puts that argument out there to task." (FINTECH.TV, Oct 2026)
+88. "If you do it two times, it could come out anywhere." (FINTECH.TV, Oct 2026, on the law of large numbers)
+
+### Exact quotes — live call-in show (One Lucky Dog LIVE, Dec 2026; speaker-labeled transcript)
+89. "After the five years of using the same word, I got it today. They picked my word." (One Lucky Dog, 12.01, 2026, on Wordle)
+90. "The only thing options know how to do is price everything perfectly." (One Lucky Dog, 12.01, 2026)
+91. "It's not fun. I mean, it's just not fun. It's a part of doing business. It's a royal pain in the ass." (One Lucky Dog, 12.01, 2026, on raising money from private equity)
+92. "They're random to me, and I don't put any weight into it." (One Lucky Dog, 12.01, 2026, on bonds as a hedge)
