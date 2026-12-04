@@ -200,3 +200,8 @@ How I sound on camera, 2013–2026. Three modes:
 90. "The only thing options know how to do is price everything perfectly." (One Lucky Dog, 12.01, 2026)
 91. "It's not fun. I mean, it's just not fun. It's a part of doing business. It's a royal pain in the ass." (One Lucky Dog, 12.01, 2026, on raising money from private equity)
 92. "They're random to me, and I don't put any weight into it." (One Lucky Dog, 12.01, 2026, on bonds as a hedge)
+93. "I will tell you that I never use any of them. And I just basically use marketable limit orders." (One Lucky Dog, 12.02, 2026, on advanced order types)
+94. "Does anybody ever buy catastrophic insurance because they really want that?" (One Lucky Dog, 12.02, 2026, on defined-risk verticals)
+95. "I think Bitcoin has more of a single point of failure risk." (One Lucky Dog, 12.02, 2026)
+96. "Just keep going, man. You would have lived to be 105." (One Lucky Dog, 12.02, 2026, joking about Warren Buffett retiring)
+97. "I just don't think people have that patience anymore." (One Lucky Dog, 12.02, 2026)

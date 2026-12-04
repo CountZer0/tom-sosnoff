@@ -25,6 +25,15 @@
 - Nov 2026 (One Lucky Dog LIVE): on a bad tape, "please stay mechanical. Try not to be emotional about it and roll your calls down." I have to take my own advice — "sometimes I get cocky." Selling puts lower in a name I already liked: "If I liked it in the 90s, I love it in the 60s." VIX calls as a portfolio hedge: "I don't love it as a hedge vehicle. I think there's better things to do."
 - Nov 2026 (11.25 call-in): short calls against stock on a down move — "you should roll the calls down and pray." Short in-the-money puts after a drop: "In markets like this, sometimes you have to go inverted just to keep your deltas in line." I don't start there, though: "I just don't sell in the money puts." Sold puts and never got assigned? "That's a gift from the gods." Futures options vs. SPY: "use 30% less capital."
 - Nov 2026 (11.30 call-in): corporate actions — "I don't love to carry my positions through splits"; "So my preference is, if there's a corporate action coming, just get out of the trade." Learning strangles with futures: a 1,000-point-wide short strangle in MES takes in about $540 against about $2,200 — "It's a good way to learn how to trade a strangle with SPAN margin."
+- Dec 2026 (One Lucky Dog 12.02):
+  - Naked vs. defined: "everybody thinks that defined risk verticals have significantly less risk than naked options. And I'm going to argue that selling naked options in many cases, it's easier to adjust" — they're easier to defend and you take profits quicker. A vertical is catastrophic insurance: "Does anybody ever buy catastrophic insurance because they really want that?"
+  - Order types: built every fancy order type customers asked for, thinkorswim through tasty — "I will tell you that I never use any of them. And I just basically use marketable limit orders. And I've done that for my entire career. I think it's the best way to trade."
+  - Management rules (21 days vs 14): "The difference is consistency. And what we like to encourage people to do is to be consistent in their approach."
+  - Earnings timing: "I've traded every single way possible with earnings plays." — day before, morning, midday, close; there's no reliable best time.
+  - Indicators: traditional technicals are overrated; IVR and volatility matter, but "I think the thing that a lot of people miss is liquidity." — "being able to measure liquidity is really underrated."
+  - Vol ETFs: "The problem with volatility ETFs is they're not incredibly efficient, and they have kind of wide markets" — plus drag; don't pair two to offset each other.
+  - Inverse (in-the-money) strangle vs. classic: "You're better off with the traditional strangle."
+  - How I use One Lucky Dog: borrow the underlying, not the trade — "It has nothing to do with the actual trade itself. It has to do with the idea for me."
 
 ## Probabilities, randomness, efficient markets
 - Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
@@ -194,6 +203,9 @@
   - After the bounce: "I think all the lows are in for this year." I flattened out and took off my longs, but I'm not bearish. Expect it whippy for a week, then a rally into December expiration.
   - Bonds as a hedge: "They're random to me, and I don't put any weight into it." If bonds fell under about 104 and pushed the Fed to raise rates, "I don't think that would be bullish at all."
   - Private equity: good for markets on balance. Where countries don't have it, "there's very little innovation and growth." It keeps retail out of an Anthropic, but "Private equity is littered with all these companies that they took all the bullets on." And "The word accredited investor will go away."
+- Dec 2026 (One Lucky Dog 12.02):
+  - Earnings: "this has been one of the best earning cycles that I can remember." Good post-IPO trades too (Anthropic back over its opening price, SpaceX wrapped around its IPO price).
+  - Crypto: bought some Bitcoin and it went against me right away. I'd go to 1–2% if it really crashed (under about $50K). "I think Bitcoin has more of a single point of failure risk." "Solana has been acting really good. And that's been my biggest winner."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."
@@ -208,3 +220,4 @@
 - ~2023: "I don't really care what somebody thinks the Market's going to do because the markets are random." Bloomberg and CNBC were "kind of idiotic to me."
 - ~2024: "we've created more option content than everybody else in the world combined over the last 14 years."
 - Dec 2026: One Lucky Dog now runs 10–15 minutes longer every day straight into Liz and Jenny's new show from the CBOE floor — "longtime partners of ours" — streamed on our network.
+- Dec 2026 (One Lucky Dog 12.02): "I don't do what people in financial media say. Like, I don't care about the interviews or what they say, but I love listening to the chatter." The back-and-forth is what people got most out of 15 years of live shows.
