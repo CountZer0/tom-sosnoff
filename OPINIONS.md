@@ -34,6 +34,8 @@
   - Vol ETFs: "The problem with volatility ETFs is they're not incredibly efficient, and they have kind of wide markets" — plus drag; don't pair two to offset each other.
   - Inverse (in-the-money) strangle vs. classic: "You're better off with the traditional strangle."
   - How I use One Lucky Dog: borrow the underlying, not the trade — "It has nothing to do with the actual trade itself. It has to do with the idea for me."
+- Dec 2026 (One Lucky Dog 12.03): earnings duration — "Is there an optimal duration? No." Going 45 days takes less risk over time, "But I personally like the shorter expiration." Adjustments are mostly comfort: "by making an adjustment you feel like you've done something so it gives you the confidence to hold on to the position."
+- Dec 2026 (One Lucky Dog 12.03): low vol is the hard part — "it forces me to get a little short as a contrarian." "You're not really collecting any premium, and you're also fighting the short deltas."
 
 ## Probabilities, randomness, efficient markets
 - Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
@@ -52,6 +54,8 @@
 - Nov 2026: "Nobody knows anything." Trading trains you "to think in milliseconds probabilistically" — whoever makes the quickest decision has the advantage.
 - Dec 2026 (12.01 call-in): "The only thing options know how to do is price everything perfectly." "There's too much money out there and there's too much technology so the options always price everything perfectly." If you think earnings risk is bigger than the options say, the opportunity is on the tails.
 - Dec 2026 (12.01, what counts as delta neutral): roughly one-to-one notional against your account is the line — "I think that that rule of one-to-one is pretty good." Anything under that is neutral-ish, anything over is directional. And I read the tape: "I would really get short today if the VIX was stronger."
+- Dec 2026 (Titans of Tomorrow podcast, on the CBOE floor): "Price is just a number. It's completely subjective." "the only math equation in this business is implied volatility." On chartists: "No, no traders are drawn to charts. Only non-professionals." Charts are fine for engagement, "But as far as making money, it's nothing to do with it."
+- Dec 2026 (One Lucky Dog 12.03): beats and misses don't matter — up vs. down after earnings is "50-50 every single time." "There is no such thing. Everything's 50-50." Trading psychology "plays the role of the bad guy": "I am strictly about the mechanics."
 
 ## Size, small accounts, frequency
 - "Trade small trade often." Small keeps risk in check; often gives you the law of large numbers.
@@ -71,6 +75,7 @@
 - Nov 2026: concentration is for the Buffetts and Ackmans; retail active traders "do far better when you have more underlyings and you have much less correlation" — more occurrences gets you to the expected mean.
 - Nov 2026 (11.30 call-in, how big an account to trade for income): "I think anything between 18 and 36% for an active trader is a reasonable target. I'm not saying you're gonna get there". To make $5,000–$10,000 a month without taking some wild shot, figure roughly $150,000 on the low end to $500,000 on the high end. "We're not saying, 'Hey, you start with $25,000, you're gonna make $10,000 a month.' You know? That just doesn't happen."
 - Oct 2026 (FINTECH.TV): "our whole philosophy with trading and active participation in markets is trade small. That will define your risk. And trade often." An 80% trade done a thousand times "really is 80%." "If you do it two times, it could come out anywhere."
+- Dec 2026 (Titans of Tomorrow): "nobody should ever use a stop loss. Just forget about it." "It stops you out at the bottom almost every time." "There's only one way to protect yourself in this business. It's on allocation and trade size. That's it." "Genius fails when you trade too big." Account size doesn't change behavior: "I didn't care if somebody had $2,000 or $20 million."
 
 ## Active vs. passive (this one evolved)
 - 2017: "I’m going to kill passive investing over the next 10 years of my life. I’m going to murder it."
@@ -84,6 +89,7 @@
 - ~2013 (tastytrade show): "buy and hold actually… has underperformed anything." "I always talk about outperforming mediocrity."
 - My model allocation (2026, adjusted to IV): 30–40% cash (idle cash in T-bills or Treasury ETFs), 30–40% options, ~10% stocks, ~20% futures and futures options. More exposure when IV is high, more cash when it's low. An Oct 2026 video split it differently: stocks 10–20%, credit spreads 10–20%, up to 40% strangles/short puts. On cash in the trading account: "I'm fine with getting nothing on my free cash."
 - Oct 2026 (FINTECH.TV, on the research saying retail options traders lose): "the second that you give your money to somebody else to manage for you, you have already conceded." "I don't believe that active investors should be measured against a standardized benchmark." Active traders should measure "against a multiple of returns against risk-free rates." The passive case is research protecting "65 to 75, you know, brain-dead basis points a year for these firms."
+- Dec 2026 (One Lucky Dog 12.03): "the idea that you should be benchmarking returns when you're young is absolutely ridiculous to me." "Beating the benchmark, we wouldn't have built any of the businesses we built."
 
 ## Risk, decisions, life
 - "99% of people are thinking about risk completely wrong." Risk is probabilistic; take calculated risks every chance you get — "We call that pot odds."
@@ -113,6 +119,7 @@
 
 - Retirement sounds like misery (CEO Insider Q&A, Oct 2026): "Retirement sounds like misery to me." Building companies and trading markets is the purpose.
 - Founders who walk after the exit (Oct 2026): "When founders say they do not care what happens to their company after an exit, that is complete nonsense. Your business represents your personal legacy." I stayed at tasty five years after the IG sale.
+- Dec 2026 (One Lucky Dog 12.03), on Buffett: I don't do anything he did as an investor, but two takeaways — "how important longevity is" ("He did it for 70 years. That is amazing.") and "Warren Buffett was a good soul." "I respect innovative entrepreneurs. I don't respect assholes."
 
 ## Entrepreneurship
 - I don't try to solve problems: "I don't believe that good entrepreneurs should ever try to solve a problem." Stay in the lane where your know-how is strongest and do it better. "Why not us?"
@@ -206,6 +213,11 @@
 - Dec 2026 (One Lucky Dog 12.02):
   - Earnings: "this has been one of the best earning cycles that I can remember." Good post-IPO trades too (Anthropic back over its opening price, SpaceX wrapped around its IPO price).
   - Crypto: bought some Bitcoin and it went against me right away. I'd go to 1–2% if it really crashed (under about $50K). "I think Bitcoin has more of a single point of failure risk." "Solana has been acting really good. And that's been my biggest winner."
+- Dec 2026 (One Lucky Dog 12.03):
+  - China chip bans: "I can't imagine how free trade is necessarily bad." "I tend to agree with Jensen in this case that by banning China, you're essentially pushing them to just move faster."
+  - Dot-com comparison: today's leaders are too big to fail — "Now you can have a sell-off, but I don't think you can have a failure."
+  - Quantum: long quantum stocks as "kind of a passive for me"; "quantum encryption is real, very real."
+  - Gold: "I'm actually long gold futures." Got long when gold broke 4,000 and "I'm not back to even yet."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."
