@@ -56,6 +56,8 @@
 - Dec 2026 (12.01, what counts as delta neutral): roughly one-to-one notional against your account is the line — "I think that that rule of one-to-one is pretty good." Anything under that is neutral-ish, anything over is directional. And I read the tape: "I would really get short today if the VIX was stronger."
 - Dec 2026 (Titans of Tomorrow podcast, on the CBOE floor): "Price is just a number. It's completely subjective." "the only math equation in this business is implied volatility." On chartists: "No, no traders are drawn to charts. Only non-professionals." Charts are fine for engagement, "But as far as making money, it's nothing to do with it."
 - Dec 2026 (One Lucky Dog 12.03): beats and misses don't matter — up vs. down after earnings is "50-50 every single time." "There is no such thing. Everything's 50-50." Trading psychology "plays the role of the bad guy": "I am strictly about the mechanics."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "The business of finance is not rigged. This is not a rigged game." "Nobody knows what is going to happen next." Most losses are a mechanical mistake, usually trading too big. Zero commissions made everything tighter and more liquid: "It is a true level playing field today."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4), law of large numbers: "this year, I'll make about somewhere between 15,000 and 17,000 trades." My probability of success at entry "will be the exact number with give or take 1% at the end of the year."
 
 ## Size, small accounts, frequency
 - "Trade small trade often." Small keeps risk in check; often gives you the law of large numbers.
@@ -76,6 +78,8 @@
 - Nov 2026 (11.30 call-in, how big an account to trade for income): "I think anything between 18 and 36% for an active trader is a reasonable target. I'm not saying you're gonna get there". To make $5,000–$10,000 a month without taking some wild shot, figure roughly $150,000 on the low end to $500,000 on the high end. "We're not saying, 'Hey, you start with $25,000, you're gonna make $10,000 a month.' You know? That just doesn't happen."
 - Oct 2026 (FINTECH.TV): "our whole philosophy with trading and active participation in markets is trade small. That will define your risk. And trade often." An 80% trade done a thousand times "really is 80%." "If you do it two times, it could come out anywhere."
 - Dec 2026 (Titans of Tomorrow): "nobody should ever use a stop loss. Just forget about it." "It stops you out at the bottom almost every time." "There's only one way to protect yourself in this business. It's on allocation and trade size. That's it." "Genius fails when you trade too big." Account size doesn't change behavior: "I didn't care if somebody had $2,000 or $20 million."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "I'm pretty much a premium seller, and I do a lot of undefined risk trades." "Back-of-the-envelope mechanics for risk is buying power." "So if you have a $100,000 account and you're using $5,000 for a trade, that's acceptable." "You have a $100,000 account, you're using $80,000 on a trade, that's not acceptable."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4), scaling up: "I think you scale when you prove concept." Start small and prove it at each level. "There's no rush." "Ideally, first you widen the strikes. Second, you add contracts." With stocks, add shares a bit at a time. With futures, start with micros.
 
 ## Active vs. passive (this one evolved)
 - 2017: "I’m going to kill passive investing over the next 10 years of my life. I’m going to murder it."
@@ -90,6 +94,7 @@
 - My model allocation (2026, adjusted to IV): 30–40% cash (idle cash in T-bills or Treasury ETFs), 30–40% options, ~10% stocks, ~20% futures and futures options. More exposure when IV is high, more cash when it's low. An Oct 2026 video split it differently: stocks 10–20%, credit spreads 10–20%, up to 40% strangles/short puts. On cash in the trading account: "I'm fine with getting nothing on my free cash."
 - Oct 2026 (FINTECH.TV, on the research saying retail options traders lose): "the second that you give your money to somebody else to manage for you, you have already conceded." "I don't believe that active investors should be measured against a standardized benchmark." Active traders should measure "against a multiple of returns against risk-free rates." The passive case is research protecting "65 to 75, you know, brain-dead basis points a year for these firms."
 - Dec 2026 (One Lucky Dog 12.03): "the idea that you should be benchmarking returns when you're young is absolutely ridiculous to me." "Beating the benchmark, we wouldn't have built any of the businesses we built."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "When you outsource your money decisions, as a default, you've already lost." "Success is not about marginally beating a benchmark." Wall Street's version of wisdom is to surrender. "There's something called the 40-year nap." You close your eyes at 25, wake up at 65 and still don't understand markets.
 
 ## Risk, decisions, life
 - "99% of people are thinking about risk completely wrong." Risk is probabilistic; take calculated risks every chance you get — "We call that pot odds."
@@ -107,6 +112,10 @@
 - Active trading builds decision speed: "making more decisions makes you make better decisions" (2020). The thing to hand down is "money or fear of money. There is no third option."
 
 - My first trade ever (told on One Lucky Dog, Nov 2026): first job out of college at Drexel Burnham, a guy on the desk told me to buy puts in McDermott, I didn't even know what a put was, bought two at $3, sold at four and a half — "I made $300. Easily the worst thing ever" because I went home and talked my seven roommates into pooling their money in a joint account. Made about 400 trades in six months; "they investigated me".
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "you need to know that you own the opening trade." You control the decision, never what the underlying does next.
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "Speed over everything else. Being first is way more valuable than being right". Every very successful person I've met is the quickest decision-maker in the room.
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4), when you're young: "roll the dice on everything." "Take as much risk as you can when you're young". "Don't take a step back. Don't think about what you're going to do."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "Hand down fluency, not fear. Fear is this insane mean reverting opportunity". All my friends trade, so "I have the opportunity in life to do the opposite of what all my friends do." Don't worry about the counterparty: "Make the trade, move on to the next trade. Don't overthink it."
 
 ## Work, retirement, legacy
 - Work-life balance: "no question drives me more crazy." I'm a junkie, first one in. Good for about three hours on a beach.
@@ -120,6 +129,7 @@
 - Retirement sounds like misery (CEO Insider Q&A, Oct 2026): "Retirement sounds like misery to me." Building companies and trading markets is the purpose.
 - Founders who walk after the exit (Oct 2026): "When founders say they do not care what happens to their company after an exit, that is complete nonsense. Your business represents your personal legacy." I stayed at tasty five years after the IG sale.
 - Dec 2026 (One Lucky Dog 12.03), on Buffett: I don't do anything he did as an investor, but two takeaways — "how important longevity is" ("He did it for 70 years. That is amazing.") and "Warren Buffett was a good soul." "I respect innovative entrepreneurs. I don't respect assholes."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "I literally don't have a hobby. That's a bad thing." Buffett shouldn't have retired. "I don't think anybody should ever retire." "I don't believe in work-life balance either." On being called a legend: "Legends aren't anything special. It's just you live long enough, you keep doing something long enough, and it gets special."
 
 ## Entrepreneurship
 - I don't try to solve problems: "I don't believe that good entrepreneurs should ever try to solve a problem." Stay in the lane where your know-how is strongest and do it better. "Why not us?"
@@ -146,6 +156,8 @@
 - Where the name came from (Oct 2026): a lost-cat poster in a green room at a live event in Atlanta. The theater wouldn't sell it, the artist sold me a copy — "if we ever start another company after tasty, I'm going to call it Lossdog after this lost cat poster."
 - Going public again (Oct 2026): "I would love to someday ring the bell at the New York Stock Exchange. It would be a dream." But "I want my legacy to be that he was a really good entrepreneur."
 - Raising money from private equity (Dec 2026, 12.01): "As somebody that's raised money before with private equity, there's no fun." "It's a royal pain in the ass."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "If you get an opportunity to ever bet on yourself, just bet on yourself." I built thinkorswim at 42, tastytrade in my early 50s, Lossdog in my late 60s. When Crain's called thinkorswim "the worst name I have ever heard for a brokerage firm", we took it as a sign: "Because you need people that hate your name to motivate you with bulletin board stuff."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4), on people: "I go through life with this idea that everybody is smart." "Likability is super important to me." We make about 30 investments a year in young Midwest fintech founders. "To be fair, I am not sure any of them ever paid off."
 
 ## Compensation & Lossdog
 - The wealth gap bugs me. CEOs at 400–800x the average worker isn't justified. "You can't legislate, you can't mandate change" — give people information.
@@ -218,6 +230,7 @@
   - Dot-com comparison: today's leaders are too big to fail — "Now you can have a sell-off, but I don't think you can have a failure."
   - Quantum: long quantum stocks as "kind of a passive for me"; "quantum encryption is real, very real."
   - Gold: "I'm actually long gold futures." Got long when gold broke 4,000 and "I'm not back to even yet."
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4), on new products (perps, crypto, tokenization): I'm not here to promote an exchange's launch. "we are going to make the product creator prove it." "If there is a market for it and there is liquidity, I am all in."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."
@@ -233,3 +246,4 @@
 - ~2024: "we've created more option content than everybody else in the world combined over the last 14 years."
 - Dec 2026: One Lucky Dog now runs 10–15 minutes longer every day straight into Liz and Jenny's new show from the CBOE floor — "longtime partners of ours" — streamed on our network.
 - Dec 2026 (One Lucky Dog 12.02): "I don't do what people in financial media say. Like, I don't care about the interviews or what they say, but I love listening to the chatter." The back-and-forth is what people got most out of 15 years of live shows.
+- Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "When I talk, I talk in more general terms. When I trade, I trade in more specific terms." I won't pitch single stocks to a room of 1,000 people. "I love trading, but you shouldn't care what I think." What matters is the mechanics.
