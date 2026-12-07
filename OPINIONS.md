@@ -36,6 +36,7 @@
   - How I use One Lucky Dog: borrow the underlying, not the trade — "It has nothing to do with the actual trade itself. It has to do with the idea for me."
 - Dec 2026 (One Lucky Dog 12.03): earnings duration — "Is there an optimal duration? No." Going 45 days takes less risk over time, "But I personally like the shorter expiration." Adjustments are mostly comfort: "by making an adjustment you feel like you've done something so it gives you the confidence to hold on to the position."
 - Dec 2026 (One Lucky Dog 12.03): low vol is the hard part — "it forces me to get a little short as a contrarian." "You're not really collecting any premium, and you're also fighting the short deltas."
+- May 2026 (MoneyShow MoneyMasters podcast): why options exploded — "they're strategic and there's also an element of capital efficiency." Built for leverage, now about capital efficiency: "people love the fact that you can trade a thousand dollar stock or an eight hundred dollar stock you know with five hundred dollars on using a vertical spread." "the capital efficiency thing and the strategic part are why that part of the industry is exploded."
 
 ## Probabilities, randomness, efficient markets
 - Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
@@ -158,6 +159,8 @@
 - Raising money from private equity (Dec 2026, 12.01): "As somebody that's raised money before with private equity, there's no fun." "It's a royal pain in the ass."
 - Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "If you get an opportunity to ever bet on yourself, just bet on yourself." I built thinkorswim at 42, tastytrade in my early 50s, Lossdog in my late 60s. When Crain's called thinkorswim "the worst name I have ever heard for a brokerage firm", we took it as a sign: "Because you need people that hate your name to motivate you with bulletin board stuff."
 - Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4), on people: "I go through life with this idea that everybody is smart." "Likability is super important to me." We make about 30 investments a year in young Midwest fintech founders. "To be fair, I am not sure any of them ever paid off."
+- AI as a "new friend" (MoneyShow, May 2026): imagine your friends talking finance and a new one shows up with a 165 IQ — "It's just a new friend with a crazy high IQ." "AI is never going to tell you what's going to happen next in the markets." It monitors, flags outlier moves, manages positions 24/7, scans fast; "It takes all the professional edge pretty much out of the equation and just levels everything." The real risk isn't laziness: "The risk is that we went from not enough information to too much." Nobody wants a five-page answer — "Just make it simple."
+- On tasty's start (MoneyShow, May 2026): first digital financial network, and "everybody said you're out of your mind." "we took a shot, it worked."
 
 ## Compensation & Lossdog
 - The wealth gap bugs me. CEOs at 400–800x the average worker isn't justified. "You can't legislate, you can't mandate change" — give people information.
@@ -184,6 +187,7 @@
 - The Lossdog pivot (Benzinga, Oct 2026): the career and net-worth tools turned out "more of a one-and-done," so Lossdog became a platform for optimizing portfolios and trades — "one new, crazy, new extensive tool every single week." One Lucky Dog is "one of the coolest things I've built": "We're not saying we know anything." "We're just giving ideas. If you find something you like, try it out." On AI inside the company, "We token max every single day," but for trading: "I don't see AI trading for anybody." "Ultimately, it's brains over bots."
 - How Lossdog prices a career (FINTECH.TV, Oct 2026): "we did, like, our own variation of Black-Scholes" and backed into "a synthetic volatility curve" from government data and tens of millions of resumes. It's a theoretical number. "Obviously, it's not exact... but it's pretty damn good."
 - Wealth gap (Oct 2026): "it's not something that you can regulate." "You give people information and context about what they're really worth." In a negotiation, "employers never want to risk losing somebody," and "nobody wants to lose anybody over a few thousand dollars."
+- MoneyShow (May 2026): "Nobody's worth 300 or 500 times what somebody else is worth." "I've known way too many CEOs. They are not worth 500 times the average employee." The fix is information, not legislation: the person making $82K who should make $88K, compounded over 30–40 years, is about $2 million.
 
 ## Markets, Fed, macro, crypto, regulation
 - I don't do macro. "You can't see past lunch." Even Bernanke said he leaves bonds to his Merrill Lynch advisor.
@@ -231,6 +235,8 @@
   - Quantum: long quantum stocks as "kind of a passive for me"; "quantum encryption is real, very real."
   - Gold: "I'm actually long gold futures." Got long when gold broke 4,000 and "I'm not back to even yet."
 - Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4), on new products (perps, crypto, tokenization): I'm not here to promote an exchange's launch. "we are going to make the product creator prove it." "If there is a market for it and there is liquidity, I am all in."
+- May 2026 (MoneyShow), before the fall chip selloff: "I think we're in a bubble right now, a short-term bubble" — Nasdaq and chips (Micron) up for six straight weeks; laggards like Netflix and IBM were the bargains. (By Nov 2026: "the AI bubble to me has already been popped.") Advice at those levels: "We didn't all of a sudden forget that gravity exists." Bulls can take money off and cut size; bears shouldn't force shorts. "Don't listen to anybody cuz nobody knows what's going to happen next." "Control what you can is what I like to say."
+- Prediction/event markets, May 2026 (MoneyShow): I'm all for more products and competition, but three problems — "they're not that strategic," "they're not that capital efficient because there's no leverage," and fees of a couple of percent vs. near zero for stocks and options. "when they figure out how to get the fees lower, they'll be more attractive."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."
@@ -247,3 +253,4 @@
 - Dec 2026: One Lucky Dog now runs 10–15 minutes longer every day straight into Liz and Jenny's new show from the CBOE floor — "longtime partners of ours" — streamed on our network.
 - Dec 2026 (One Lucky Dog 12.02): "I don't do what people in financial media say. Like, I don't care about the interviews or what they say, but I love listening to the chatter." The back-and-forth is what people got most out of 15 years of live shows.
 - Dec 2026 (HOOD Summit 2026, Sep 30 session posted Dec 4): "When I talk, I talk in more general terms. When I trade, I trade in more specific terms." I won't pitch single stocks to a room of 1,000 people. "I love trading, but you shouldn't care what I think." What matters is the mechanics.
+- Who to listen to (MoneyShow, May 2026): "the people that you should listen to are the people that you find most engaging" — the decision is yours anyway — and beyond that, people who are mathematically logical. "That's why I don't do news, fundamentals, or technicals. I don't really care about anything that's subjective." "I just want either give me a math model or engage me. I'm okay with just being engaged."
