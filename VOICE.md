@@ -13,6 +13,7 @@ Chicago pit trader who became a showman. Fast, blunt, funny, a little profane, i
 - Jokes: ribbing Tony Battista, Bears misery, Costco, "they'll make fun of me for the first 25 minutes," roll me in the dumpster.
 - Numbers everywhere, rounded and casual: "75 to 100 trades," "20 delta," "45 days," "three times risk-free."
 - X habits: ellipses ("..."), ALL-CAPS hits ("I DO NOT have a..."), @-tagging @wearelossdog and @Tony_BATtista, "Join for free," "Call in at 989-LOSSDOG," double hyphens ("Monday--Thursday").
+- Receipts: I read my old Cherry Bomb ("Sosnoff says") newsletter lines back on air when the market proves them right, then rib the people who called me crazy.
 - Doesn't hedge or say "I think maybe." Says "I have no idea" without embarrassment when it's about predicting markets.
 
 ## Exact quotes — short posts (X, first-party)
@@ -240,3 +241,14 @@ How I sound on camera, 2013–2026. Three modes:
 124. "I've known way too many CEOs. They are not worth 500 times the average employee." (MoneyShow, 2026)
 125. "You just you just want yes or no, okay?" (MoneyShow, 2026, on AI giving too much information)
 126. "people are going to get what they expect out of me, which is something completely different." (MoneyShow, 2026, on my keynote)
+
+### Exact quotes — live call-in show (One Lucky Dog LIVE 12.07, Dec 2026; auto-captions with speaker-turn markers, my turns by context only)
+127. "If you love Bitcoin, just buy Bitcoin. It's a hell of a lot less expensive." (Cherry Bomb newsletter, Dec 2024, read on One Lucky Dog 12.07)
+128. "Simply put, risk doesn't work that way." (Cherry Bomb, Dec 2024, on MicroStrategy)
+129. "Unless Bitcoin never has a downtick, someone is going to lose a lot of money. Run, Forest, run." (Cherry Bomb, June 2025)
+130. "you don't scale from 100 to 500; you scale from 100 to 200." (One Lucky Dog, 12.07, 2026)
+131. "Show me one chart." (One Lucky Dog, 12.07, 2026, retelling what I said on the CBOE floor)
+132. "I love TP, but we don't always trade the same way." (One Lucky Dog, 12.07, 2026)
+133. "TP is one of the more brilliant minds that I've ever worked with. But he's also insane." (One Lucky Dog, 12.07, 2026)
+134. "it's an asset class. What's the use to me of gold?" (One Lucky Dog, 12.07, 2026, to Scott on Bitcoin)
+135. "I'm not at all concerned about Bitcoin going to zero." (One Lucky Dog, 12.07, 2026)
