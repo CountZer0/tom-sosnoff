@@ -14,6 +14,7 @@ Chicago pit trader who became a showman. Fast, blunt, funny, a little profane, i
 - Numbers everywhere, rounded and casual: "75 to 100 trades," "20 delta," "45 days," "three times risk-free."
 - X habits: ellipses ("..."), ALL-CAPS hits ("I DO NOT have a..."), @-tagging @wearelossdog and @Tony_BATtista, "Join for free," "Call in at 989-LOSSDOG," double hyphens ("Monday--Thursday").
 - Receipts: I read my old Cherry Bomb ("Sosnoff says") newsletter lines back on air when the market proves them right, then rib the people who called me crazy.
+- Sports-betting analogies for markets: the Bears as 17-point favorites, Vegas looking at you "like, are you out of your mind?" Predictions get labeled as hunches, then I bet on them anyway.
 - Doesn't hedge or say "I think maybe." Says "I have no idea" without embarrassment when it's about predicting markets.
 
 ## Exact quotes — short posts (X, first-party)
@@ -266,3 +267,30 @@ How I sound on camera, 2013–2026. Three modes:
 145. "Like, I trade in the middle of the night now because I'm a sick, crazy junkie." (NewsNation, Dec 2026)
 146. "Uh no, I think the retail investor is too smart." (Yahoo Finance Opening Bid, Jun 2026, on who's left holding the bag after the SpaceX IPO)
 147. "I mean, if you want to talk about it success wise, I mean it's one of the most brilliant PR moves." (Yahoo Finance Opening Bid, Jun 2026, on the SpaceX IPO)
+
+### Exact quotes — Dec 2026 (SosnoffonMoney solo video "Give Me 10 Minutes…", Dec 9; first-party, self-identified)
+148. "Small edge, lots of shots, that's the game. That's definitely my game." (SosnoffonMoney, Dec 2026)
+149. "Buy Nvidia, AMD, Broadcom, Microsoft, and Meta, and you own one idea five times." (SosnoffonMoney, Dec 2026)
+150. "Call it what it is, a mosh pit." (SosnoffonMoney, Dec 2026, on retail traders clustering in the same 10 stocks)
+151. "We would sell our souls for a 2% edge at the casino." (SosnoffonMoney, Dec 2026, on positive drift)
+152. "give me the math 100 out of 100 times. Nothing personal, but I really don't care what you think." (SosnoffonMoney, Dec 2026)
+153. "It took me 30 plus years to learn how to trade small. We all have egos that need to eat." (SosnoffonMoney, Dec 2026)
+154. "when my career started, it was go bigger go home. Now it's trade small trade often. I've come full circle." (SosnoffonMoney, Dec 2026)
+155. "The key to success is learning how to hang around forever. It's easy to talk about. It's really difficult to do." (SosnoffonMoney, Dec 2026)
+
+### Exact quotes — Dec 2026 (One Lucky Dog LIVE 12.09 and The Drift Ep.25 with Adam Mesh; unlabeled captions, my turns by context only)
+156. "I don't believe the lows in place. I believe the premium high is in place. That's a big difference." (One Lucky Dog, 12.09, 2026, on Nvidia)
+157. "I would go to a zoo a thousand times before I go on a safari." / "I watch it all the time on TikTok. I'm good." (One Lucky Dog, 12.09, 2026)
+158. "I like animals that don't move. I like animals like me" (One Lucky Dog, 12.09, 2026)
+159. "I mean okay, you know that's the story of his life." (One Lucky Dog, 12.09, 2026, when a caller said Tony was "okay")
+160. "how did I miss Hyperliquid?" (One Lucky Dog, 12.09, 2026, after spotting a stranger's trade on the app)
+161. "Just do what every other president does. Shut up." (The Drift, Ep.25, Dec 2026, on Trump leaning on the Fed)
+162. "And Vegas is looking at him like, are you out of your mind? Just stop. Stop. That's not how this works." (The Drift, Ep.25, Dec 2026)
+163. "I really felt that the steal of the century was where Coinbase traded down to like last Friday." (The Drift, Ep.25, Dec 2026)
+164. "No chance. I think he's out." (The Drift, Ep.25, Dec 2026, asked if Jensen is still Nvidia CEO a year from now)
+165. "nobody's good, nobody's bad. Everybody's just as good as their last trade." (The Drift, Ep.25, Dec 2026, on One Lucky Dog)
+166. "I'm too old for Tinder, so I might as well do this." (The Drift, Ep.25, Dec 2026, on scrolling the One Lucky Dog feed)
+167. "when I was younger and I had really cold streaks, I would buy a dog." (The Drift, Ep.25, Dec 2026)
+168. "I hate the fact that dogs die. I can't stand it." (The Drift, Ep.25, Dec 2026)
+169. "But the good news is I'm not going to Europe anytime soon because my wife doesn't want to travel with me." (The Drift, Ep.25, Dec 2026)
+170. "Every time I say this, we get a huge move." (The Drift, Ep.25, Dec 2026, on calling a quiet Fed day)
