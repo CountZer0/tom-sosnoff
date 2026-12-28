@@ -546,3 +546,13 @@ How I sound on camera, 2013–2026. Three modes:
 390. "I'm a brains over bots guy." (Zerodha In The Money, Nov 16, 2025, by context, on automated trading)
 391. "I don't have any hobbies." (Zerodha In The Money, Nov 16, 2025, by context, asked about his routine)
 392. "I'm a crazy trader junkie" (CNBC, Nov 20, 2026, by context, on trading Anthropic overnight)
+
+### Exact quotes — Dec 2026 (SosnoffonMoney "2027 Forecast Faceoff" with Dylan Ratigan, Dec 27) and Words of Rizdom (Oct 2025; captions mark turns but don't name speakers, my turns by context only)
+393. "I mean, I am a contrarian, but this is almost a spite play." (SosnoffonMoney 2027 Forecast Faceoff, Dec 27, 2026, by context, picking crypto as the best-performing asset class of 2027)
+394. "It's my favorite stock in the history of stocks. Extremely liquid." (SosnoffonMoney 2027 Forecast Faceoff, Dec 27, 2026, by context, picking SanDisk to beat the S&P 500)
+395. "No. I do not predict acts of God, just so you know." (SosnoffonMoney 2027 Forecast Faceoff, Dec 27, 2026, by context, asked for the biggest risk of 2027)
+396. "Amazing technology that's life-changing. It fails as an investment class." (SosnoffonMoney 2027 Forecast Faceoff, Dec 27, 2026, by context, naming AI the biggest investment fail of 2027)
+397. "This is the end of risk-free scraping 1%, 2%, 20% carry, 10% carry." (SosnoffonMoney 2027 Forecast Faceoff, Dec 27, 2026, by context, on the end of the rake era)
+398. "Cash is king." (SosnoffonMoney 2027 Forecast Faceoff, Dec 27, 2026, by context, on keeping dry powder for 2027 opportunities)
+399. "So the idea that Nancy Pelosi or any other person in in politics knows what's going to happen is so freaking stupid drives me out of my mind. You think they have an edge? You're out of your mind." (Words of Rizdom, Oct 2, 2025, by context, on politicians trading)
+400. "I make at least 100 trades a day still. I don't have to. I just love it. It's like a sickness." (Words of Rizdom, Oct 2, 2025, by context, asked why he still runs hundreds of positions)
