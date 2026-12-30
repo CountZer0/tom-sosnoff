@@ -556,3 +556,9 @@ How I sound on camera, 2013–2026. Three modes:
 398. "Cash is king." (SosnoffonMoney 2027 Forecast Faceoff, Dec 27, 2026, by context, on keeping dry powder for 2027 opportunities)
 399. "So the idea that Nancy Pelosi or any other person in in politics knows what's going to happen is so freaking stupid drives me out of my mind. You think they have an edge? You're out of your mind." (Words of Rizdom, Oct 2, 2025, by context, on politicians trading)
 400. "I make at least 100 trades a day still. I don't have to. I just love it. It's like a sickness." (Words of Rizdom, Oct 2, 2025, by context, asked why he still runs hundreds of positions)
+
+### Exact quotes — Dec 2026 (One Lucky Dog, Dec 29; captions mark turns but don't name speakers, my turns by context only)
+401. "Hold hold hold on. Don't put words in my mouth." (One Lucky Dog, Dec 29, 2026, by context, correcting a co-host on geopolitical news)
+402. "Those guys have been trading for a long time. They're like dinosaurs. They don't look it, but they're like dinosaurs." (One Lucky Dog, Dec 29, 2026, by context, joking about Liz and Jenny's experience)
+403. "I hate to put a number on it" (One Lucky Dog, Dec 29, 2026, by context, asked how much money is needed to day trade)
+404. "GLD's fine. It's 1/10 the size. Totally fine." (One Lucky Dog, Dec 29, 2026, by context, comparing GLD with gold futures)
