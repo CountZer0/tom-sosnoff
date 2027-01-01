@@ -62,6 +62,17 @@
 - Nov 2025 (Zerodha In The Money, by context), Indicators beyond implied volatility: I look for extreme prices and check option skew, but open interest tells me little in liquid products. "There's no advantage to open interest" "99% of my trades are very liquid underlyings. So open interest is not a factor." I rarely backtest myself. "my whole world is inside of two standard deviations"
 - Nov 2025 (Zerodha In The Money, by context), Scalping: I've scalped for decades alongside position trading, watching price rather than charts. "It's an engagement tool. It's fun. It keeps my mind sharp."
 - Nov 2025 (Zerodha In The Money, by context), Trading bots: AI helps traders learn and understand risk, but I don't think retail trading bots are the future. "Their their their bots are better than your bot." "AI is going to be an extremely valuable tool in helping traders"
+- Dec 31, 2026 (One Lucky Dog 12.31, by context [ctx]):
+  - Currency options: check liquidity in the British pound, which is half the size of the euro; euro strangles use the same mechanics as stock strangles. "the British pound look out for liquidity because the option liquidity in the British pound is is a little bit suspect"
+  - Euro strangles: "the Euro, you would use the exact same mechanics that you would use for trading"
+  - Diagonal spreads: "I would not be a seller of a diagonal, I'm a buyer."
+  - Price discovery when selling the PANW call credit spread live in a wide market: start with a higher credit and work down. "Yes, and I started at $2. So I did a little price discovery."
+  - Zero-DTE exits are based on time rather than price stops; I prefer to be out by late morning or midday. "So, I like to get out based on time, not necessarily based on"
+  - Stops: "I don't use stop orders to start with"
+  - Late zero-DTE trades: "in the zero DTEs, I don't like to hold things past 11"
+  - Liquidity stays fairly stable after the first 15–20 minutes, but I like trading earlier in the day; 45 days in and covering by 21 days is a flexible rule of thumb. "I like earlier in the day as opposed to later."
+  - I prefer individual stocks for selling premium because there are more of them and usually more volatility; commodities and indexes are occasional high-IV opportunities. "personally, I like trading individual underlyings"
+  - Why stocks: "there's always going to be more choices in stocks"
 
 ## Probabilities, randomness, efficient markets
 - Markets are random and efficient. "Nobody ever knows anything. It's the beauty of markets." After 40+ years, "I have no better chance than that person does of knowing what it's going to do."
@@ -146,6 +157,8 @@
 - Nov 2026 (Theta Profits, by context), rule of thumb for an average ($50,000) account: undefined-risk positions 4 to 7% each, 10% at most; defined-risk 0.3 to 1.5%. (Hedge Alpha AI, Dec 2026, by context:) with risk-free rates around 5%, 1.5 to 3% a month is a reasonable target for a disciplined premium seller, and "Not everybody gets there".
 - Nov 2025 (Zerodha In The Money, by context), Diversification: mostly through non-correlated underlyings such as gold, silver and bonds. "you diversify through um non-correlated underlyings and through strategy."
 - Nov 2025 (Zerodha In The Money, by context), Tail events: size is the defense. "I don't know that there's another way you can get around um outlier risk other than trade size."
+- Dec 31, 2026 (One Lucky Dog 12.31, by context [ctx]):
+  - On portfolio margin, I agree with Scott that it's optional to have and you don't have to use the extra buying power. "I agree with Scott"
 
 ## Active vs. passive (this one evolved)
 - 2017: "I’m going to kill passive investing over the next 10 years of my life. I’m going to murder it."
@@ -202,6 +215,9 @@
 - Jun 2026 (Outlier Trading Unhedged, by context), Higher education needs to change faster and cost less. "the higher education system is broken because the way we charge tuition and the way we, you know, the way curriculums are so slow to change"
 - Nov 2025 (Zerodha In The Money, by context), New traders should learn by trading and find their own style. "the key to becoming a better trader is to is to trade." "I think you have to let people experiment for themselves."
 - Jun 2026 (Outlier Trading Unhedged, by context), Commencement speeches: hire a comedian. "It really bothers me when tech billionaires get up there and start talking about how their creations are going to take away your jobs."
+- Dec 31, 2026 (One Lucky Dog 12.31, by context [ctx]):
+  - Lossdog doesn't research sector leaders or takeover candidates for callers; an LLM can generate ideas, but takeover speculation is only a very small lottery trade. "I wouldn't use these as the basis for my overall trading"
+  - My 2026 review: the stocks I had the strongest opinions on were my biggest losers, while mechanical trading in Nvidia and Apple, where I had no opinion, did better. "the mechanics worked out way better than me having, you know, a directional opinion"
 
 ## Work, retirement, legacy
 - Work-life balance: "no question drives me more crazy." I'm a junkie, first one in. Good for about three hours on a beach.
@@ -480,6 +496,10 @@
   - I prefer GC to GLD for gold because GC has a somewhat better market; GLD is fine and smaller. I don't trade XAU options. "I don't trade XAU options. I I do I do trade GLD, but I prefer GC."
   - I dislike cruises and wouldn't trade cruise stocks. "I think all cruise ships should be out of business."
   - I may buy back part of a short-option position to take profits while keeping the rest on, and sell again if the stock rises. "So I just was taking some profits"
+- Dec 31, 2026 (One Lucky Dog 12.31, by context [ctx]):
+  - Into 2027, I want to be long bonds and short the US dollar; I thought Bitcoin might close 2026 nearer 43,000–44,000, but it rallied beforehand. "you have to be long bonds and short dollar"
+  - Assume markets are cyclical and look for price extremes; bonds and the dollar are among the biggest extremes. "those two, bonds and the US dollar are the two two of the greatest price extremes out there"
+  - Be careful with copper after the overnight tariff spike: option volume was light and the contracts are huge. "I would be very careful. These are huge contracts, too."
 
 ## Real estate (evolved)
 - 2020: "Real estate in the inner cities is getting ridiculously cheap."

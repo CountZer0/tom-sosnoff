@@ -562,3 +562,8 @@ How I sound on camera, 2013–2026. Three modes:
 402. "Those guys have been trading for a long time. They're like dinosaurs. They don't look it, but they're like dinosaurs." (One Lucky Dog, Dec 29, 2026, by context, joking about Liz and Jenny's experience)
 403. "I hate to put a number on it" (One Lucky Dog, Dec 29, 2026, by context, asked how much money is needed to day trade)
 404. "GLD's fine. It's 1/10 the size. Totally fine." (One Lucky Dog, Dec 29, 2026, by context, comparing GLD with gold futures)
+
+### Exact quotes — Dec 2026 (One Lucky Dog, Dec 31; captions mark turns but don't name speakers, my turns by context only)
+405. "I think I'm a better zero DTE trader when I can watch it." (One Lucky Dog, Dec 31, 2026, by context, responding to a co-host on monitoring zero-DTE trades)
+406. "If you stay small, throw it out there, tell me what happened." (One Lucky Dog, Dec 31, 2026, by context, joking about leaving zero-DTE trades unwatched)
+407. "Yeah, give it to me." (One Lucky Dog, Dec 31, 2026, by context, taking a question my co-host saved for me)
