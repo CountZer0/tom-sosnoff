@@ -216,7 +216,6 @@
 - Nov 2025 (Zerodha In The Money, by context), New traders should learn by trading and find their own style. "the key to becoming a better trader is to is to trade." "I think you have to let people experiment for themselves."
 - Jun 2026 (Outlier Trading Unhedged, by context), Commencement speeches: hire a comedian. "It really bothers me when tech billionaires get up there and start talking about how their creations are going to take away your jobs."
 - Dec 31, 2026 (One Lucky Dog 12.31, by context [ctx]):
-  - Lossdog doesn't research sector leaders or takeover candidates for callers; an LLM can generate ideas, but takeover speculation is only a very small lottery trade. "I wouldn't use these as the basis for my overall trading"
   - My 2026 review: the stocks I had the strongest opinions on were my biggest losers, while mechanical trading in Nvidia and Apple, where I had no opinion, did better. "the mechanics worked out way better than me having, you know, a directional opinion"
 
 ## Work, retirement, legacy
